@@ -83,7 +83,6 @@ model.save("soundguard_model.keras")
   "model_input_shape": [128, 128, 1]
 }
 
-!pip install streamlit
 
 import streamlit as st
 import librosa, librosa.display
